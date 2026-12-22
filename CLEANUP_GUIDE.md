@@ -37,9 +37,9 @@ Common locations for example files in Sylius plugins:
 ## Step 3: Identify Configuration to Clean
 
 ### Service Definitions
-**File:** `config/services.xml`
+**File:** `config/services.php`
 - Remove service definitions for example controllers
-- Look for: `<service id="...Controller\ExampleController" />`
+- Look for: `->set(ExampleController::class)`
 
 ### Routing
 **Files:** `config/routes/shop.yaml`, `config/routes/admin.yaml`
@@ -80,7 +80,7 @@ Use this checklist to ensure complete cleanup:
    - [ ] Behat test files (`tests/Behat/`)
 
 2. **Clean configurations:**
-   - [ ] Remove service definitions from `config/services.xml`
+   - [ ] Remove service definitions from `config/services.php`
    - [ ] Remove routes from `config/routes/*.yaml`
    - [ ] Remove twig hooks from `config/twig_hooks/*.yaml` or remove entire directory if empty
    - [ ] Remove broken imports from `config/config.yaml`
@@ -141,7 +141,7 @@ make phpstan
 Never delete these essential files:
 - `src/[PluginName]Plugin.php` (main plugin class)
 - `src/DependencyInjection/` (directory structure)
-- `config/services.xml` (keep file, just clean content)
+- `config/services.php` (keep file, just clean content)
 - `config/*_routing.yaml` (keep files, just clean content)
 - `composer.json`, `package.json`
 - Essential directories: `src/`, `config/`, `templates/`, `tests/`

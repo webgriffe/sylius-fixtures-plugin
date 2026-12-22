@@ -64,7 +64,7 @@ Common locations for example files in Sylius plugins:
 - Clean up any example-specific configuration
 
 ### Behat Suites
-**File:** `tests/Behat/Resources/suites.yml`
+**File:** `tests/Behat/Resources/suites.php`
 - Remove suite definitions for example features
 - Look for suites with example/demo names
 
@@ -85,7 +85,7 @@ Use this checklist to ensure complete cleanup:
    - [ ] Remove twig hooks from `config/twig_hooks/*.yaml` or remove entire directory if empty
    - [ ] Remove broken imports from `config/config.yaml`
    - [ ] Remove JavaScript imports from `assets/*/entrypoint.js`
-   - [ ] Remove test suites from `tests/Behat/Resources/suites.yml`
+   - [ ] Remove test suites from `tests/Behat/Resources/suites.php`
 
 3. **Additional cleanup:**
    - [ ] Remove empty directories (e.g., `config/twig_hooks/` if only contains placeholder files)

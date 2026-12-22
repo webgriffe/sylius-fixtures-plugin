@@ -7,13 +7,23 @@ and wine experiences) ready to be loaded on any Sylius project.
 ## Installation
 
 ```bash
-composer require webgriffe/sylius-fixtures-plugin --dev
+composer require webgriffe/sylius-fixtures-plugin
 ```
 
+It is a dependency of production as well, so that the demo store can be loaded on a staging or demo environment.
 Register the plugin in `config/bundles.php`:
 
 ```php
-Webgriffe\SyliusFixturesPlugin\WebgriffeSyliusFixturesPlugin::class => ['dev' => true, 'test' => true],
+Webgriffe\SyliusFixturesPlugin\WebgriffeSyliusFixturesPlugin::class => ['all' => true],
+```
+
+Import its configuration, which brings the `webgriffe` suite and dresses the shop as the demo wine shop (see
+[Shop](#shop)):
+
+```yaml
+# config/packages/webgriffe_sylius_fixtures.yaml
+imports:
+    - { resource: '@WebgriffeSyliusFixturesPlugin/config/config.yaml' }
 ```
 
 ## What it adds to the Sylius fixtures
@@ -452,13 +462,7 @@ after installing the plugin.
 
 ## The demo store
 
-Import the fixtures file of the plugin to get the `webgriffe` suite:
-
-```yaml
-# config/packages/sylius_fixtures.yaml
-imports:
-    - { resource: '@WebgriffeSyliusFixturesPlugin/Resources/config/app/fixtures.yaml' }
-```
+With the configuration of the plugin imported, load the `webgriffe` suite:
 
 ```bash
 bin/console sylius:fixtures:load webgriffe -n

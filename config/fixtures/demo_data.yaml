@@ -468,6 +468,7 @@ sylius_fixtures:
                     options:
                         # most of the orders of an Italian wine shop are Italian, and they carry a province
                         amount: 12
+                        completed_since: '-4 weeks'
                         channel: 'ecommerce'
                         country: 'IT'
 
@@ -479,6 +480,7 @@ sylius_fixtures:
                     name: order
                     options:
                         amount: 5
+                        completed_since: '-4 weeks'
                         channel: 'ecommerce'
                         fulfilled: true
 
@@ -486,5 +488,6 @@ sylius_fixtures:
                     name: order
                     options:
                         amount: 3
+                        completed_since: '-4 weeks'
                         channel: 'ecommerce'
                         state: 'cancelled'

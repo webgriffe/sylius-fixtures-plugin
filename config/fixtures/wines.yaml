@@ -600,9 +600,9 @@ sylius_fixtures:
                                         en_US: 93
                                         fr_FR: 93
                                     vino_degustazione_online:
-                                        it_IT: '2026-10-22 19:00:00'
-                                        en_US: '2026-10-24 18:00:00'
-                                        fr_FR: '2026-10-29 19:30:00'
+                                        it_IT: 'thursday +2 weeks 19:00'
+                                        en_US: 'saturday +2 weeks 18:00'
+                                        fr_FR: 'thursday +3 weeks 19:30'
                                     vino_note_degustazione:
                                         it_IT: |-
                                             Colore: granato con riflessi aranciati.
@@ -683,9 +683,9 @@ sylius_fixtures:
                                         en_US: ['meditazione']
                                         fr_FR: ['meditazione']
                                     vino_degustazione_online:
-                                        it_IT: '2026-11-05 19:00:00'
-                                        en_US: '2026-11-07 18:00:00'
-                                        fr_FR: '2026-11-12 19:30:00'
+                                        it_IT: 'thursday +4 weeks 19:00'
+                                        en_US: 'saturday +4 weeks 18:00'
+                                        fr_FR: 'thursday +5 weeks 19:30'
                                     vino_note_degustazione:
                                         it_IT: |-
                                             Colore: rubino cupo, quasi impenetrabile.
@@ -1456,9 +1456,9 @@ sylius_fixtures:
                                         en_US: ['aperitivo']
                                         fr_FR: ['pasto']
                                     vino_degustazione_online:
-                                        it_IT: '2026-12-03 19:00:00'
-                                        en_US: '2026-12-05 18:00:00'
-                                        fr_FR: '2026-12-10 19:30:00'
+                                        it_IT: 'thursday +8 weeks 19:00'
+                                        en_US: 'saturday +8 weeks 18:00'
+                                        fr_FR: 'thursday +9 weeks 19:30'
                                     vino_note_degustazione:
                                         it_IT: |-
                                             Colore: paglierino brillante, perlage fine e persistente.

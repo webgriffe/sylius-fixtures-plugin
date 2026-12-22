@@ -254,10 +254,10 @@ sylius_fixtures:
                                         en_US: 0.5
                                         fr_FR: 0.5
                                     esperienza_prossima_partenza:
-                                        it_IT: '2026-10-17'
-                                        en_US: '2026-10-24'
-                                        fr_FR: '2026-11-07'
-                                    esperienza_fine_prenotazioni: '2026-11-15 23:59:00'
+                                        it_IT: 'third saturday of october'
+                                        en_US: 'fourth saturday of october'
+                                        fr_FR: 'second saturday of october'
+                                    esperienza_fine_prenotazioni: 'last sunday of october 23:59'
                                 images:
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/chianti_1.webp', type: 'main' }
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/degustazione_1.webp' }
@@ -328,10 +328,10 @@ sylius_fixtures:
                                         en_US: 0.5
                                         fr_FR: 0.5
                                     esperienza_prossima_partenza:
-                                        it_IT: '2027-05-15'
-                                        en_US: '2027-05-22'
-                                        fr_FR: '2027-06-05'
-                                    esperienza_fine_prenotazioni: '2027-09-15 23:59:00'
+                                        it_IT: 'third saturday of may'
+                                        en_US: 'fourth saturday of may'
+                                        fr_FR: 'first saturday of june'
+                                    esperienza_fine_prenotazioni: 'second sunday of june 23:59'
                                 images:
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/appennino_1.webp', type: 'main' }
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/formaggi_1.webp' }
@@ -402,10 +402,10 @@ sylius_fixtures:
                                         en_US: 0.5
                                         fr_FR: 0.5
                                     esperienza_prossima_partenza:
-                                        it_IT: '2026-10-10'
-                                        en_US: '2026-10-31'
-                                        fr_FR: '2026-10-24'
-                                    esperienza_fine_prenotazioni: '2026-11-20 23:59:00'
+                                        it_IT: 'second saturday of october'
+                                        en_US: 'last saturday of october'
+                                        fr_FR: 'fourth saturday of october'
+                                    esperienza_fine_prenotazioni: 'first sunday of november 23:59'
                                 images:
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/vigneto_1.webp', type: 'main' }
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/degustazione_1.webp' }
@@ -476,10 +476,10 @@ sylius_fixtures:
                                         en_US: 0.5
                                         fr_FR: 0.5
                                     esperienza_prossima_partenza:
-                                        it_IT: '2026-10-24'
-                                        en_US: '2026-11-07'
-                                        fr_FR: '2026-11-14'
-                                    esperienza_fine_prenotazioni: '2026-12-10 23:59:00'
+                                        it_IT: 'fourth saturday of october'
+                                        en_US: 'first saturday of november'
+                                        fr_FR: 'second saturday of november'
+                                    esperienza_fine_prenotazioni: 'third sunday of november 23:59'
                                 images:
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/colline_1.webp', type: 'main' }
                                     - { path: '@WebgriffeSyliusFixturesPlugin/fixtures/images/esperienze/formaggi_1.webp' }

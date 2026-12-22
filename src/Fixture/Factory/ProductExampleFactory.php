@@ -70,6 +70,7 @@ final readonly class ProductExampleFactory implements ExampleFactoryInterface
 
         /** @var array<string, mixed> $attributes */
         $attributes = $options['product_attributes'] ?? [];
+        $attributes = array_map($this->resolveSeasonalDates(...), $attributes);
         $options['product_attributes'] = array_map($this->defaultAttributeValueOf(...), $attributes);
         if ([] === $options['product_attributes']) {
             unset($options['product_attributes']);
@@ -94,6 +95,19 @@ final readonly class ProductExampleFactory implements ExampleFactoryInterface
         }
 
         return $product;
+    }
+
+    private function resolveSeasonalDates(mixed $value): mixed
+    {
+        if (is_array($value)) {
+            return array_map($this->resolveSeasonalDates(...), $value);
+        }
+
+        if (!is_string($value) || !SeasonalDate::matches($value)) {
+            return $value;
+        }
+
+        return SeasonalDate::next($value, new \DateTimeImmutable());
     }
 
     /**

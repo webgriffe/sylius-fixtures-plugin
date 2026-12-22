@@ -89,6 +89,7 @@ sylius_fixtures:
 | Option | Description |
 |---|---|
 | `state` | `completed` (default) or `cancelled`, to show cancelled orders in the admin as well |
+| `completed_since` | Start of the period the orders are spread over, up to now, as a [relative date](https://www.php.net/manual/en/datetime.formats.php): `'-4 weeks'`. `'-1 year'` by default, as in Sylius |
 
 ```yaml
                 cancelled_orders:
@@ -151,6 +152,17 @@ every locale as Sylius does, or a map of locale to value:
 A map is recognized as translated when **all** its keys are locale codes: any other array is a value of its own,
 like the list of choices of a `select` attribute. The dates of the translated values are written as strings,
 the plugin turns them into dates as Sylius does for the others.
+
+A date can be relative to the day the fixtures are loaded, so the demo store never shows an expired one:
+
+```yaml
+                                product_attributes:
+                                    online_tasting: 'thursday +2 weeks 19:00'
+                                    next_departure: 'third saturday of october'
+```
+
+A day of a month, such as the second one, is always its **next** occurrence: this year if it is still to come, next
+year otherwise. PHP alone would always read it as the one of the current year.
 
 The values of a `select` attribute are the keys of its choices, always as a list, multiple or not:
 
